@@ -1,4 +1,4 @@
-# Para Centos o RedHat
+**# Para Centos o RedHat**
 
 ### Verificar el Sistema Operativo:
 
@@ -6,7 +6,7 @@
 `# cat /etc/issue` <br />
 `# uname -a`
 
-# Para Centos
+**# Para Centos**
 
 ### Instalar xinetd:
 
@@ -23,7 +23,7 @@
 `# firewall-cmd --permanent --add-port=6556/tcp` <br /><br />
 `# firewall-cmd –reload`
 
-# Para redhat
+**# Para redhat**
 
 ### Verificar si existe xinetd e iniciarlo:
 
@@ -80,6 +80,8 @@
 
 `# chkconfig –list`
 
+**# NOTAS VARIAS**
+
 # En caso de necesitar configurar el SNMP
 
 `# yum install -y net-snmp net-snmp-utils` <br />
@@ -89,3 +91,4 @@
 `# echo "syslocation here" >>snmpd.conf` <br />
 `# echo "syscontact root@localhost" >>snmpd.conf` <br />
 `# systemctl enable snmpd && systemctl start snmpd`
+
