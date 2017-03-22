@@ -48,6 +48,7 @@
 
 `rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-scientificlinux/6.1/x86_64/os/Packages/xinetd-2.3.14-31.el6.x86_64.rpm` <br />
 `rpm -ivh xinetd-2.3.14-31.el6.x86_64.rpm`
+`service xinetd start`
 
 ### Agregar la excepcion en el firewall:
 
