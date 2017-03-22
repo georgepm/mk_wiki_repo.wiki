@@ -1,15 +1,57 @@
-## Para Centos
+# Para Centos o RedHat
 
 ### Verificar el Sistema Operativo:
 
 `cat /proc/version` <br />
 `cat /etc/issue`
 
+# Para Centos
+
 ### Instalar xinetd:
 
 `yum install xinetd` <br />
 `systemctl status xinetd` <br />
 `systemctl start xinetd`
+
+### Revisar si el firewall esta activo
+
+`firewall-cmd –status`
+
+### Incluir las excepciones en el firewall (de estar activo el servicio):
+
+`firewall-cmd --permanent --add-port=6556/tcp` <br />
+`firewall-cmd –reload`
+
+# Para redhat
+
+### Verificar si existe xinetd e iniciarlo:
+
+`service xinetd status` <br />
+`service xinetd start`
+
+## Caso contrario instalar el XINETD para (SOLO PARA REDHAT El 6):
+
+### Crear los usuarios necesarios
+
+`groupadd mockbuild` <br />
+`useradd -g mockbuild mockbuild` <br />
+
+### Bajar xinetd e iniciarlo
+
+`rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-scientificlinux/6.1/x86_64/os/Packages/xinetd-2.3.14-31.el6.x86_64.rpm` <br />
+`service xinetd start`
+
+### revisar si el iptables esta encendido
+
+`service iptables status`
+
+### Agregar la excepcion en el firewall:
+
+`iptables -I INPUT -p tcp -m tcp –-dport 6556 -j ACCEPT` <br />
+`service iptables save` <br />
+`service iptables reload`
+
+# Para Centos o Redhat, instalar el agente
 
 ### Instalar el agent de Check_mk:
 
@@ -21,39 +63,6 @@
 ### Verificar que existan los servicios de xinetd y check_mk:
 
 `chkconfig –list`
-
-### Incluir las excepciones en el firewall:
-
-`firewall-cmd --permanent --add-port=6556/tcp` <br />
-`firewall-cmd –reload`
-
-# Para redhat
-
-### Verificar el Sistema Operativo:
-
-`cat /proc/version` <br />
-`cat /etc/issue`
-
-### Verificar si existe xinetd e iniciarlo:
-
-`service xinetd status` <br />
-`service xinetd start`
-
-### Crear los usuarios necesarios
-
-`groupadd mockbuild` <br />
-`useradd -g mockbuild mockbuild` <br />
-
-## Caso contrario instalar el XINETD para (SOLO PARA REDHAT El 6):
-
-`rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-scientificlinux/6.1/x86_64/os/Packages/xinetd-2.3.14-31.el6.x86_64.rpm` <br />
-`service xinetd start`
-
-### Agregar la excepcion en el firewall:
-
-`iptables -I INPUT -p tcp -m tcp –-dport 6556 -j ACCEPT` <br />
-`service iptables save` <br />
-`service iptables reload`
 
 # En caso de necesitar configurar el SNMP
 
