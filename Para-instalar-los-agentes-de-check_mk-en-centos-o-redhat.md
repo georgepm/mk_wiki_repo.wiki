@@ -30,7 +30,7 @@
 `service xinetd status` <br />
 `service xinetd start`
 
-## Caso contrario instalar el XINETD:
+## Caso contrario para instalar el XINETD, seguir el siguiente procedimiento:
 
 ### Crear los usuarios necesarios
 
