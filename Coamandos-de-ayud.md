@@ -1,7 +1,7 @@
 
-# **NOTAS VARIAS**
+## **NOTAS VARIAS**
 
-## En caso de necesitar configurar el SNMP
+### En caso de necesitar configurar el SNMP
 
 `# yum install -y net-snmp net-snmp-utils` <br />
 `# cd /etc/snmp` <br />
