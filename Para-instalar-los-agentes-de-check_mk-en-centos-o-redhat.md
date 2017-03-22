@@ -49,16 +49,12 @@ iptables -I INPUT -p tcp -m tcp –-dport 6556 -j ACCEPT
 service iptables save
 service iptables reload
 
+# En caso de necesitar configurar el SNMP
 
-
-
-
-
-En caso de necesitar configurar el SNMP:
-yum install -y net-snmp net-snmp-utils
-# cd /etc/snmp
-# cp -p snmpd.conf snmpd.conf.dist
-# echo "rocommunity public">snmpd.conf
-# echo "syslocation here" >>snmpd.conf
-# echo "syscontact root@localhost" >>snmpd.conf
-# systemctl enable snmpd && systemctl start snmpd
+`yum install -y net-snmp net-snmp-utils`
+`# cd /etc/snmp`
+`# cp -p snmpd.conf snmpd.conf.dist`
+`# echo "rocommunity public">snmpd.conf`
+`# echo "syslocation here" >>snmpd.conf`
+`# echo "syscontact root@localhost" >>snmpd.conf`
+`# systemctl enable snmpd && systemctl start snmpd`
