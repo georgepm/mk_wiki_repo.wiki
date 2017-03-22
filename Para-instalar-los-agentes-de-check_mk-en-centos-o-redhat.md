@@ -41,7 +41,7 @@
 
 ### (SOLO PARA REDHAT El 5 x86_64)
 
-rpm -ivh ftp://ftp.pbone.net/mirror/www.startcom.org/AS-5.0.1/os/x86_64/StartCom/RPMS/xinetd-2.3.14-10.el5.x86_64.rpm
+`rpm -ivh ftp://ftp.pbone.net/mirror/www.startcom.org/AS-5.0.1/os/x86_64/StartCom/RPMS/xinetd-2.3.14-10.el5.x86_64.rpm`
 
 ### (SOLO PARA REDHAT El 6 x86_64)
 
@@ -49,7 +49,7 @@ rpm -ivh ftp://ftp.pbone.net/mirror/www.startcom.org/AS-5.0.1/os/x86_64/StartCom
 
 ### (SOLO PARA REDHAT El 7 x86_64)
 
-rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-slc/centos/7.1.1503/updates/x86_64/Packages/xinetd-2.3.15-12.el7.x86_64.rpm
+`rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-slc/centos/7.1.1503/updates/x86_64/Packages/xinetd-2.3.15-12.el7.x86_64.rpm`
 
 ### Iniciar el servicio xinetd
 
