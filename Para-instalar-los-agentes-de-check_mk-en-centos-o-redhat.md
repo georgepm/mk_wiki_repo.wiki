@@ -29,7 +29,7 @@
 `service xinetd status` <br />
 `service xinetd start`
 
-## Caso contrario instalar el XINETD para (SOLO PARA REDHAT El 6):
+## Caso contrario instalar el XINETD:
 
 ### Crear los usuarios necesarios
 
@@ -38,7 +38,20 @@
 
 ### Bajar xinetd e iniciarlo
 
+### (SOLO PARA REDHAT El 5)
+
+rpm -ivh 
+
+### (SOLO PARA REDHAT El 6)
+
 `rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-scientificlinux/6.1/x86_64/os/Packages/xinetd-2.3.14-31.el6.x86_64.rpm` <br /><br />
+
+### (SOLO PARA REDHAT El 7)
+
+rpm -ivh 
+
+### Iniciar el servicio xinetd
+
 `service xinetd start`
 
 ### revisar si el iptables esta encendido
