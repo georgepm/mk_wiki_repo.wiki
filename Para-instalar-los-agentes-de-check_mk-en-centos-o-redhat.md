@@ -1,4 +1,4 @@
-**# Para Centos o RedHat**
+# **Para Centos o RedHat**
 
 ### Verificar el Sistema Operativo:
 
@@ -6,7 +6,7 @@
 `# cat /etc/issue` <br />
 `# uname -a`
 
-**# Para Centos**
+# **Para Centos**
 
 ### Instalar xinetd:
 
@@ -23,7 +23,7 @@
 `# firewall-cmd --permanent --add-port=6556/tcp` <br /><br />
 `# firewall-cmd –reload`
 
-**# Para redhat**
+# **Para redhat**
 
 ### Verificar si existe xinetd e iniciarlo:
 
@@ -67,7 +67,7 @@
 `# service iptables save` <br />
 `# service iptables reload`
 
-# Para Centos o Redhat, instalar el agente
+# **Para Centos o Redhat, instalar el agente**
 
 ### Instalar el agent de Check_mk:
 
