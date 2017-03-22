@@ -30,7 +30,7 @@
 `# service xinetd status` <br />
 `# service xinetd start`
 
-## Caso contrario para instalar el XINETD, seguir el siguiente procedimiento:
+### Si no esta instalado, caso contrario para instalar el XINETD, seguir el siguiente procedimiento:
 
 ### Crear los usuarios necesarios
 
@@ -59,7 +59,7 @@
 
 `# service iptables status`
 
-### Agregar la excepcion en el firewall:
+## Agregar la excepcion en el firewall:
 
 `# iptables -I INPUT -p tcp --dport 6556 -j ACCEPT` <br /><br />
 `# service iptables save` <br />
