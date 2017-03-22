@@ -29,16 +29,24 @@
 
 # Para redhat
 
+### Verificar el Sistema Operativo:
+
+`cat /proc/version` <br />
+`cat /etc/issue`
+
 ### Verificar si existe xinetd e iniciarlo:
 
 `service xinetd status` <br />
 `service xinetd start`
 
-### Caso contrario instalarlo para el6:
+### Crear los usuarios necesarios
 
-`rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-scientificlinux/6.1/x86_64/os/Packages/xinetd-2.3.14-31.el6.x86_64.rpm` <br />
 `groupadd mockbuild` <br />
 `useradd -g mockbuild mockbuild` <br />
+
+## Caso contrario instalar el XINETD para (SOLO PARA REDHAT El 6):
+
+`rpm -ivh ftp://ftp.icm.edu.pl/vol/rzm5/linux-scientificlinux/6.1/x86_64/os/Packages/xinetd-2.3.14-31.el6.x86_64.rpm` <br />
 `rpm -ivh xinetd-2.3.14-31.el6.x86_64.rpm`
 
 ### Agregar la excepcion en el firewall:
