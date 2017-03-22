@@ -55,11 +55,13 @@
 
 `# service xinetd start`
 
+## Revisar el firewall en redhat
+
 ### revisar si el iptables esta encendido
 
 `# service iptables status`
 
-## Agregar la excepcion en el firewall:
+### Agregar la excepcion en el firewall:
 
 `# iptables -I INPUT -p tcp --dport 6556 -j ACCEPT` <br /><br />
 `# service iptables save` <br />
