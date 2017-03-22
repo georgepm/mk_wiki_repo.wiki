@@ -1,5 +1,5 @@
 
-**## NOTAS VARIAS**
+# **NOTAS VARIAS**
 
 ## En caso de necesitar configurar el SNMP
 
