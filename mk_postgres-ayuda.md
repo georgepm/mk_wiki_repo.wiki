@@ -32,8 +32,7 @@
 
 #### Nota: Para probar los plugins, al ser el bash shell, se pueden verificar asi
 
----
-
 `# sh /usr/lib/check_mk_agent/plugins/mk_postgres ` <br /><br />
+---
 Y... Listo  :metal: 
 
