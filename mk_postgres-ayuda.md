@@ -4,20 +4,20 @@
 ---
 #### Verificar la existencia de la siguiente ruta
 
-`cd /usr/lib/check_mk_agent/plugins`
+`# cd /usr/lib/check_mk_agent/plugins`
 
 #### Copiar el plugin en la carpeta
 
-`wget http://192.168.247.118/senpladesdos/check_mk/agents/plugins/mk_postgres`
+`# wget http://192.168.247.118/senpladesdos/check_mk/agents/plugins/mk_postgres`
 
 #### Algunos plugins requieren parametros adicionales de configuracion, en ese caso
 
-`cd /etc/check_mk/`
-`touch mk_postgres.cfg`
+`# cd /etc/check_mk/` <br />
+`# touch mk_postgres.cfg`
 
 #### Dar los permisos necesarios al archivo mk_postgres para que check_mk o OMD puedan verlo
 
-`chmod 400 /usr/lib/check_mk_agent/plugins/mk_postgres` <br />
+`#  chmod 400 /usr/lib/check_mk_agent/plugins/mk_postgres` <br />
 
 > Para el caso de postgres, en el archivo pg_hba.conf agregar los permisos de trust necesarios para el usuario postgres o psql (que estos son utilizados en el archivo) y desde el server requerido
 
@@ -25,7 +25,7 @@
 
 #### reiniciar los servicios
 
-`sudo service postgresql restart`
+`#  sudo service postgresql restart` <br />
 `# omd restart`
 
 ---
