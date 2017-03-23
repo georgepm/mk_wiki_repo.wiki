@@ -2,8 +2,6 @@
 
 ### En el servidor donde se encuentra la base
 ---
-<br />
-
 #### Verificar la existencia de la siguiente ruta
 
 `cd /usr/lib/check_mk_agent/plugins`
