@@ -1,13 +1,13 @@
-# En el servidor central crear un index.html
+## En el servidor central crear un index.html
 
 `# cd /var/www/html`
 `# touch index.html`
 
-# Restart web services
+## Restart web services
 
 `# service httpd restart`
 
-# Reiniciar los servicios de check_mk y nagios
+## Reiniciar los servicios de check_mk y nagios
 
 `# omd restart`
 
