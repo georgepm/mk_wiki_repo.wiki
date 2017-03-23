@@ -26,7 +26,7 @@
 #### reiniciar los servicios
 
 `sudo service postgresql restart`
-`omd restart`
+`# omd restart`
 
 ---
 
