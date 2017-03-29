@@ -16,7 +16,8 @@
 
 ### Revisar si el firewall esta activo
 
-`# firewall-cmd –status`
+`# firewall-cmd –status` <br /> o
+`# systemctl status firewalld`
 
 ### Incluir las excepciones en el firewall (de estar activo el servicio):
 
