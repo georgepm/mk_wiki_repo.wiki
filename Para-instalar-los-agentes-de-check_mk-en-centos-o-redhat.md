@@ -71,7 +71,7 @@
 
 ### Instalar el agent de Check_mk:
 
-`# mkdir /tmp/check_mk_agent/` <br />
+`# mkdir -p /tmp/check_mk_agent/` <br />
 `# cd /tmp/check_mk_agent/` <br />
 `# wget http://192.168.247.118/senpladesdos/check_mk/agents/check-mk-agent-1.2.8p18-1.noarch.rpm` <br /><br />
 `# rpm -ivh check-mk-agent-1.2.8p18-1.noarch.rpm`
