@@ -82,3 +82,13 @@
 
 `# chkconfig –list`
 
+### Para verificar si el puerto 6556 esta abierto
+
+#### Desde el server a ser monitoreado
+
+`# netstat -lntu | grep 6556`
+
+#### Desde el server de monitoreo
+
+`# telnet <IP> 6556`
+
