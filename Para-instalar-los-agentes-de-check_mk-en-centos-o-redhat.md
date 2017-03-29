@@ -16,13 +16,14 @@
 
 ### Revisar si el firewall esta activo
 
-`# firewall-cmd –status` <br /> o
+`# firewall-cmd –status` o <br />
 `# systemctl status firewalld`
 
 ### Incluir las excepciones en el firewall (de estar activo el servicio):
 
 `# firewall-cmd --permanent --add-port=6556/tcp` <br /><br />
-`# firewall-cmd –reload`
+`# firewall-cmd –reload` o <br />
+`# systemctl reload firewalld`
 
 # **Para redhat**
 
