@@ -4,7 +4,7 @@
 
 `# cat /proc/version` <br />
 `# cat /etc/issue` <br />
-`# uname -a`
+`# uname -a` <br />
 `# cat /etc/redhat-release`
 
 # **Para Centos**
