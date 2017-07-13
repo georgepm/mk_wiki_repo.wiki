@@ -93,3 +93,8 @@
 
 `# telnet <IP> 6556`
 
+#### SElinux
+
+`# yum -y install policycoreutils-python` <br />
+`# semanage port -a -t http_port_t -p tcp 8001` <br />
+
